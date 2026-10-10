@@ -21,6 +21,8 @@ NIXPKGS_ALLOW_UNFREE=1 nix run --impure github:hooreique/kakaotalk-launcher#kaka
 
 The default data directory is `${XDG_DATA_HOME:-$HOME/.local/share}/kakaotalk/wine`.
 
+When `WAYLAND_DISPLAY` is nonempty, the launcher unsets `DISPLAY` before running Wine so both the installer and KakaoTalk use Wine's native Wayland driver. X11 sessions retain their existing behavior.
+
 ## Troubleshooting
 
 - Due to a known issue, KakaoTalk may need to be launched twice to start successfully, even after installation.

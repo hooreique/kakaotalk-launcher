@@ -95,6 +95,10 @@ writeShellApplication {
     export WINE64="$WINE"
     export WINESERVER="${wine}/bin/wineserver"
     export WINE_BIN="${wine}/bin/.wine"
+    # Prefer Wine's native Wayland driver when running in a Wayland session.
+    if [[ -n "''${WAYLAND_DISPLAY:-}" ]]; then
+      unset DISPLAY
+    fi
     mkdir -p "$WINEPREFIX"
     if [[ "$WINEPREFIX" != /* ]]; then
       echo 'WINEPREFIX must be an absolute path.' >&2
