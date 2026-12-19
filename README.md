@@ -1,5 +1,9 @@
 # kakaotalk-launcher
 
+> [!WARNING]
+> **This project is deprecated and no longer maintained.**
+> No further updates or bug fixes are planned.
+
 A Nix flake for running 32-bit KakaoTalk on x86_64 Linux with Wine WoW64.
 
 ## Getting started
